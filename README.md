@@ -6,7 +6,7 @@ Currently: Autonomy Lead for UAH Space Hardware Club's University Rover Challeng
 
 ### Upstream contributions
 
-- **[PX4/pyulog](https://github.com/PX4/pyulog/pull/121)** - ULog-to-rosbag converter writing db3 and mcap directly, with multi-distro support and graceful handling of px4_msgs version mismatches.
+- **[PX4/pyulog](https://github.com/PX4/pyulog/pull/121)** - Wrote a direct ULog-to-ros2bag converter with support for all currently-supported (June 2026) ROS2 distros and handling px4_msgs version mismatches.
 - **[ros2/ros2_documentation](https://github.com/ros2/ros2_documentation/pull/5752)**, **[ros/rosdistro](https://github.com/ros/rosdistro/pull/48305)** - small fixes.
 
 C++ - Python - ROS 2 - PX4 / ArduPilot - KiCad - Nix
