@@ -1,15 +1,12 @@
 # David Sharpe
 
-B.S. Computer Engineering @ UAH (c/o 2027). I work on embedded systems and
-robotics.
+B.S. Computer Engineering @ UAH (c/o 2027). I work mainly on embedded systems and robotics.
 
-Currently: Autonomy Lead for UAH Space Hardware Club's University Rover
-Challenge team, and a research assistant at the UAH Rotorcraft Center
-working on UAS autonomy and flight-software integration.
+Currently: Autonomy Lead for UAH Space Hardware Club's University Rover Challenge team, and a research assistant at the UAH Rotorcraft Center working on UAS autonomy and flight-software integration.
 
 ### Upstream contributions
 
-- **[PX4/pyulog](https://github.com/PX4/pyulog/pull/121)** — ULog-to-rosbag converter writing db3 and mcap directly, with multi-distro support and graceful handling of px4_msgs version mismatches.
-- **[ros2/ros2_documentation](https://github.com/ros2/ros2_documentation/pull/5752)**, **[ros/rosdistro](https://github.com/ros/rosdistro/pull/48305)** — small fixes.
+- **[PX4/pyulog](https://github.com/PX4/pyulog/pull/121)** - ULog-to-rosbag converter writing db3 and mcap directly, with multi-distro support and graceful handling of px4_msgs version mismatches.
+- **[ros2/ros2_documentation](https://github.com/ros2/ros2_documentation/pull/5752)**, **[ros/rosdistro](https://github.com/ros/rosdistro/pull/48305)** - small fixes.
 
-C++ · Python · ROS 2 · PX4 / ArduPilot · KiCad · Nix
+C++ - Python - ROS 2 - PX4 / ArduPilot - KiCad - Nix
